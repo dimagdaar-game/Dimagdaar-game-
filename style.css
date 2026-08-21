@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+  text-align: center;
+}
+
+.game {
+  max-width: 450px;
+  margin: auto;
+  padding: 30px 20px;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+.score {
+  font-size: 35px;
+  font-weight: bold;
+  margin: 30px;
+}
+
+.energy {
+  margin-bottom: 30px;
+  color: #aaa;
+}
+
+.tap {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: none;
+  background: #ffd43b;
+  font-size: 80px;
+  cursor: pointer;
+  box-shadow: 0 10px 30px #000;
+}
+
+.tap:active {
+  transform: scale(0.94);
+}
+
+button:not(.tap) {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 12px;
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
